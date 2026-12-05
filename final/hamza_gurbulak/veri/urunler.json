@@ -1,0 +1,58 @@
+
+[
+  {
+    "kullanici_no": "P0001",
+    "urunler": [
+      {
+        "urun_no": "URN-101",
+        "urun_adi": "8 kişilik çikolatalı pasta",
+        "kategori": "pasta",
+        "fiyat_tl": 850,
+        "satis_birimi": "adet",
+        "stok_durumu": "stokta",
+        "stok_adedi": 5,
+        "porsiyon_kisi": 8,
+        "icerik": [
+          "buğday unu", "yumurta", "süt", "krema",
+          "kakao", "çikolata", "şeker", "tereyağı"
+        ],
+        "alerjenler": ["buğday (gluten)", "yumurta", "süt"],
+        "capraz_bulasma_durumu": "doğrulanmamış"
+      },
+      {
+        "urun_no": "URN-102",
+        "urun_adi": "Fındıklı kurabiye",
+        "kategori": "kurabiye",
+        "fiyat_tl": 220,
+        "satis_birimi": "250 g paket",
+        "stok_durumu": "stokta",
+        "stok_adedi": 12,
+        "porsiyon_kisi": null,
+        "icerik": [
+          "fındık", "buğday unu", "yumurta",
+          "tereyağı", "şeker"
+        ],
+        "alerjenler": [
+          "fındık", "buğday (gluten)", "yumurta", "süt"
+        ],
+        "capraz_bulasma_durumu": "doğrulanmamış"
+      },
+      {
+        "urun_no": "URN-103",
+        "urun_adi": "12 kişilik meyveli pasta",
+        "kategori": "pasta",
+        "fiyat_tl": 1150,
+        "satis_birimi": "adet",
+        "stok_durumu": "stokta",
+        "stok_adedi": 3,
+        "porsiyon_kisi": 12,
+        "icerik": [
+          "buğday unu", "yumurta", "süt", "krema",
+          "çilek", "muz", "şeker"
+        ],
+        "alerjenler": ["buğday (gluten)", "yumurta", "süt"],
+        "capraz_bulasma_durumu": "doğrulanmamış"
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+
+[
+  {
+    "kullanici_no": "P0001",
+    "siparisler": [
+      {
+        "siparis_no": "S-2001",
+        "urunler": [
+          {
+            "urun_no": "URN-101",
+            "urun_adi": "8 kişilik çikolatalı pasta",
+            "adet": 1,
+            "birim_fiyat_tl": 850
+          }
+        ],
+        "toplam_tutar_tl": 850,
+        "siparis_tarihi": "2026-12-01",
+        "odeme_durumu": "ödendi",
+        "hazirlik_durumu": "teslim edildi",
+        "planlanan_teslim_tarihi": "2026-12-02T15:00:00+03:00",
+        "teslimat_yontemi": "adrese teslim",
+        "teslim_edilme_tarihi": "2026-12-02T15:00:00+03:00"
+      }
+    ]
+  },
+  {
+    "kullanici_no": "P0002",
+    "siparisler": [
+      {
+        "siparis_no": "S-2002",
+        "urunler": [
+          {
+            "urun_no": "URN-103",
+            "urun_adi": "12 kişilik meyveli pasta",
+            "adet": 1,
+            "birim_fiyat_tl": 1150
+          }
+        ],
+        "toplam_tutar_tl": 1150,
+        "siparis_tarihi": "2026-12-02",
+        "odeme_durumu": "ödendi",
+        "hazirlik_durumu": "hazır",
+        "planlanan_teslim_tarihi": "2026-12-03T17:00:00+03:00",
+        "teslimat_yontemi": "mağazadan teslim",
+        "teslim_edilme_tarihi": null
+      }
+    ]
+  },
+  {
+    "kullanici_no": "P0003",
+    "siparisler": [
+      {
+        "siparis_no": "S-2003",
+        "urunler": [
+          {
+            "urun_no": "URN-101",
+            "urun_adi": "8 kişilik çikolatalı pasta",
+            "adet": 1,
+            "birim_fiyat_tl": 850
+          }
+        ],
+        "toplam_tutar_tl": 850,
+        "siparis_tarihi": "2026-12-03",
+        "odeme_durumu": "ödendi",
+        "hazirlik_durumu": "hazırlanıyor",
+        "planlanan_teslim_tarihi": "2026-12-04T15:00:00+03:00",
+        "teslimat_yontemi": "mağazadan teslim",
+        "teslim_edilme_tarihi": null
+      }
+    ]
+  }
+]
